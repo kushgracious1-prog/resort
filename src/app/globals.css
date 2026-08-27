@@ -1,0 +1,46 @@
+/**
+ * KYMA BAY RESORT & SPA DESIGN SYSTEM BRAND DECISIONS:
+ * Base color: limewash white `#F3EEE3` (light) / deep olive ink `#23281E` (dark text & dark-mode base)
+ * Accent color: sea terracotta `#C17A52` — used sparingly (links, active states, one CTA), never as a background flood
+ * Supporting neutral: warm sand-grey `#DAD2C3` for dividers, borders, and quiet section backgrounds
+ * Heading typeface: Newsreader (warm literary serif) — headings only
+ * Body typeface: Karla (rounded geometric sans) — body copy, UI labels
+ * Spacing scale: 4 / 8 / 16 / 24 / 40 / 64 / 96px
+ */
+
+@import "tailwindcss";
+
+@theme {
+  --color-limewash: #F3EEE3;
+  --color-deep-olive: #23281E;
+  --color-terracotta: #C17A52;
+  --color-terracotta-hover: #A8653F;
+  --color-sand-grey: #DAD2C3;
+  --color-sand-light: #EBE5D8;
+
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-karla), system-ui, sans-serif;
+
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-4: 16px;
+  --spacing-6: 24px;
+  --spacing-10: 40px;
+  --spacing-16: 64px;
+  --spacing-24: 96px;
+}
+
+:root {
+  --background: #F3EEE3;
+  --foreground: #23281E;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+}
