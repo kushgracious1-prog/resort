@@ -8,6 +8,7 @@ export interface Offer {
   description: string;
   inclusions: string[];
   recommendedRoomSlug: string;
+  imageUrl: string;
   imageCaption: string;
 }
 
@@ -27,6 +28,7 @@ export const OFFERS: Offer[] = [
       "Flexible early check-in and late check-out (subject to availability)"
     ],
     recommendedRoomSlug: "aegean-horizon-suite",
+    imageUrl: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=80",
     imageCaption: "Morning breakfast spread on suite terrace with calm blue Aegean background"
   },
   {
@@ -44,6 +46,7 @@ export const OFFERS: Offer[] = [
       "Daily fresh fruit and floral arrangements"
     ],
     recommendedRoomSlug: "cliffside-pool-villa",
+    imageUrl: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
     imageCaption: "Private candlelit evening table setup on cliffside deck overlooking the sea"
   },
   {
@@ -61,6 +64,7 @@ export const OFFERS: Offer[] = [
       "Take-home gift basket of fresh harvest extra virgin olive oil and sea salts"
     ],
     recommendedRoomSlug: "olive-grove-suite",
+    imageUrl: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1200&q=80",
     imageCaption: "Autumn olive harvest baskets and ceramic jars of fresh estate olive oil"
   }
 ];

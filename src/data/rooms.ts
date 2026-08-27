@@ -18,7 +18,9 @@ export interface Room {
     high: number;
   };
   features: string[];
+  heroImageUrl: string;
   heroImageCaption: string;
+  galleryImages: string[];
   galleryCaptions: string[];
   blockedDateRanges?: {
     start: string; // YYYY-MM-DD
@@ -53,7 +55,13 @@ export const ROOMS: Room[] = [
       "Nespresso coffee bar",
       "Complimentary morning herbal tea service"
     ],
+    heroImageUrl: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1600&q=85",
     heroImageCaption: "Aegean Horizon Suite terrace overlooking the sunlit coastal waters",
+    galleryImages: [
+      "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=85"
+    ],
     galleryCaptions: [
       "King bedroom with bespoke linen sheets and soft morning light",
       "Spacious marble bathroom with open rain shower",
@@ -92,7 +100,13 @@ export const ROOMS: Room[] = [
       "Walk-in closet",
       "Organic botanical toiletries"
     ],
+    heroImageUrl: "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1600&q=85",
     heroImageCaption: "Olive Grove Suite private terrace bordered by lavender and ancient olive trees",
+    galleryImages: [
+      "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=85"
+    ],
     galleryCaptions: [
       "Sunlit living lounge with daybed seating",
       "Deep soaking tub with views of the private garden",
@@ -125,7 +139,13 @@ export const ROOMS: Room[] = [
       "Dedicated host attendant",
       "Sunset aperitivo service"
     ],
+    heroImageUrl: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1600&q=85",
     heroImageCaption: "Cliffside Pool Villa infinity terrace at dusk showing Aegean horizon",
+    galleryImages: [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1600&q=85"
+    ],
     galleryCaptions: [
       "Main living pavilion with open timber ceiling",
       "Master bedroom opening directly to the private plunge pool deck",
@@ -164,7 +184,13 @@ export const ROOMS: Room[] = [
       "Direct footbridge access to harbor beach",
       "Private arrival transfer included"
     ],
+    heroImageUrl: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1600&q=85",
     heroImageCaption: "Náxima Coast Residence shaded outdoor dining veranda with harbor background",
+    galleryImages: [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85"
+    ],
     galleryCaptions: [
       "Expansive grand salon with handcrafted stone hearth",
       "Second bedroom suite with twin beds and garden balcony",
@@ -197,7 +223,13 @@ export const ROOMS: Room[] = [
       "Yoga mat & wellness kit",
       "Daily twilight wine pairing"
     ],
+    heroImageUrl: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1600&q=85",
     heroImageCaption: "Thalassa Hideaway Suite terrace just above the quiet sea cove",
+    galleryImages: [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1600&q=85"
+    ],
     galleryCaptions: [
       "Intimate king bed setup with panoramic sea windows",
       "Dip pool deck at golden hour",

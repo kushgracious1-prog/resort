@@ -28,11 +28,12 @@ export default function LocationPage() {
           </p>
         </section>
 
-        {/* MAP EMBOD SLOT & ADDRESS */}
+        {/* MAP EMBED SLOT & ADDRESS */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             <div className="lg:col-span-8">
               <ImagePlaceholder
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85"
                 caption="Interactive coastal map embed showing Náxima cove, airport route, and harbor access"
                 aspectRatio="16/9"
                 className="w-full h-full min-h-[350px]"
@@ -144,6 +145,7 @@ export default function LocationPage() {
               </div>
               <div className="lg:col-span-6">
                 <ImagePlaceholder
+                  src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1400&q=85"
                   caption="Sun-drenched Aegean headland path with olive trees overlooking quiet blue water"
                   aspectRatio="4/3"
                 />

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { ImagePlaceholder } from "@/components/ui/ImagePlaceholder";
-import { ROOMS, Room } from "@/data/rooms";
+import { ROOMS } from "@/data/rooms";
 import { Users, Maximize, ArrowRight } from "lucide-react";
 
 export default function RoomsPage() {
@@ -88,6 +88,7 @@ export default function RoomsPage() {
               >
                 <div className="space-y-4">
                   <ImagePlaceholder
+                    src={room.heroImageUrl}
                     caption={room.heroImageCaption}
                     aspectRatio="4/3"
                   />

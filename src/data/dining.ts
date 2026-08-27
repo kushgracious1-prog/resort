@@ -6,6 +6,7 @@ export interface DiningVenue {
   hours: string;
   ambiance: string;
   concept: string;
+  heroImageUrl: string;
   heroImageCaption: string;
   menuHighlights: {
     category: string;
@@ -26,6 +27,7 @@ export const DINING_VENUES: DiningVenue[] = [
     hours: "Lunch 12:30 – 16:00 | Dinner 19:00 – 23:00",
     ambiance: "Unpretentious coastal charm, wooden tables, sea breeze, soft acoustic music",
     concept: "Traditional Aegean Seafood & Garden Terroir",
+    heroImageUrl: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
     heroImageCaption: "Outdoor dining tables under tamarix trees right along the harbor water edge",
     menuHighlights: [
       {
@@ -78,6 +80,7 @@ export const DINING_VENUES: DiningVenue[] = [
     hours: "Open Daily 17:30 – 00:30",
     ambiance: "Intimate cliffside sunset lounge, low linen seating, ambient soft lighting",
     concept: "Aegean Volcanic Wines & Artisanal Cured Bites",
+    heroImageUrl: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1200&q=80",
     heroImageCaption: "Wine glasses set on cliffside terrace counter overlooking golden sunset",
     menuHighlights: [
       {

@@ -50,6 +50,7 @@ export default function WellnessPage() {
           </p>
           <div className="pt-6 max-w-5xl mx-auto">
             <ImagePlaceholder
+              src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=85"
               caption="Open-air thalassotherapy pool overlooking the quiet sea headland at early morning"
               aspectRatio="21/9"
             />

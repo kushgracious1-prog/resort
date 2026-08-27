@@ -28,6 +28,7 @@ export default function AboutPage() {
           </p>
           <div className="pt-4 max-w-5xl mx-auto">
             <ImagePlaceholder
+              src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=2000&q=85"
               caption="Archive photograph of original stone guest rooms built by Nikos Kyriakou in 1976 alongside current restored resort headland"
               aspectRatio="21/9"
             />
@@ -55,6 +56,7 @@ export default function AboutPage() {
             </div>
             <div className="lg:col-span-6">
               <ImagePlaceholder
+                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1400&q=85"
                 caption="Elena Kyriakou standing under the shade of the restored family olive grove"
                 aspectRatio="4/3"
               />

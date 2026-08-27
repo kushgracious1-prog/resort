@@ -34,6 +34,7 @@ export default function HomePage() {
           {/* Hero Image Slot */}
           <div className="mt-10 md:mt-14">
             <ImagePlaceholder
+              src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=2000&q=90"
               caption="Panoramic view of Kyma Bay suites stepping down the headland toward the sea at morning light"
               aspectRatio="21/9"
               className="w-full shadow-xs"
@@ -73,7 +74,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* WELCOME / HOST STORY SNIPPET (Asymmetric Two-Column Layout) */}
+        {/* WELCOME / HOST STORY SNIPPET */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5 space-y-6">
@@ -109,6 +110,7 @@ export default function HomePage() {
 
             <div className="lg:col-span-7">
               <ImagePlaceholder
+                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1400&q=85"
                 caption="Elena Kyriakou pouring fresh olive oil at the outdoor morning terrace"
                 aspectRatio="4/3"
                 className="w-full"
@@ -142,6 +144,7 @@ export default function HomePage() {
               <div key={room.id} className="bg-limewash border border-sand-grey flex flex-col justify-between group">
                 <div className="space-y-4">
                   <ImagePlaceholder
+                    src={room.heroImageUrl}
                     caption={room.heroImageCaption}
                     aspectRatio="4/3"
                   />
@@ -173,12 +176,13 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* DINING HIGHLIGHT (Full-Bleed / Big Stat Section) */}
+        {/* DINING HIGHLIGHT */}
         <section className="bg-sand-light/60 border-y border-sand-grey py-16 md:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6">
                 <ImagePlaceholder
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=85"
                   caption="Taverna Náxima long table set under stone arches by the water"
                   aspectRatio="4/3"
                 />
@@ -238,7 +242,7 @@ export default function HomePage() {
             {featuredExperiences.map((item) => (
               <div key={item.id} className="border border-sand-grey p-6 space-y-4 bg-limewash flex flex-col justify-between">
                 <div className="space-y-3">
-                  <ImagePlaceholder caption={item.imageCaption} aspectRatio="16/9" />
+                  <ImagePlaceholder src={item.imageUrl} caption={item.imageCaption} aspectRatio="16/9" />
                   <span className="text-[11px] font-sans uppercase tracking-wider text-terracotta block">
                     {item.category} • {item.duration}
                   </span>
@@ -263,7 +267,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* PULL-QUOTE / TESTIMONIAL SECTION */}
+        {/* PULL-QUOTE */}
         <section className="max-w-4xl mx-auto px-4 text-center space-y-6">
           <Quote className="w-8 h-8 text-terracotta/40 mx-auto" />
           <p className="font-serif text-2xl sm:text-3xl text-deep-olive leading-relaxed italic">
@@ -299,6 +303,7 @@ export default function HomePage() {
             </div>
             <div className="md:col-span-5">
               <ImagePlaceholder
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
                 caption="Illustrated coastal map slot showing Náxima bay position and island cove"
                 aspectRatio="4/3"
               />

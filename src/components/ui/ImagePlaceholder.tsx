@@ -3,6 +3,7 @@ import { cn } from "@/lib/utils";
 
 export interface ImagePlaceholderProps extends React.HTMLAttributes<HTMLDivElement> {
   caption: string;
+  src?: string;
   aspectRatio?: "16/9" | "4/3" | "1/1" | "21/9" | "3/4" | "auto";
   heightClass?: string;
   className?: string;
@@ -10,6 +11,7 @@ export interface ImagePlaceholderProps extends React.HTMLAttributes<HTMLDivEleme
 
 export function ImagePlaceholder({
   caption,
+  src,
   aspectRatio = "16/9",
   heightClass,
   className,
@@ -24,6 +26,32 @@ export function ImagePlaceholder({
     "auto": "",
   };
 
+  if (src) {
+    return (
+      <div
+        className={cn(
+          "relative overflow-hidden border border-sand-grey/80 bg-sand-light/60 rounded-none group",
+          aspectStyles[aspectRatio] || "",
+          heightClass || "",
+          className
+        )}
+        {...props}
+      >
+        <img
+          src={src}
+          alt={caption}
+          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          loading="lazy"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-deep-olive/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex items-end">
+          <span className="text-[11px] font-sans text-limewash uppercase tracking-wider line-clamp-1">
+            {caption}
+          </span>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div
       className={cn(
@@ -34,7 +62,7 @@ export function ImagePlaceholder({
       )}
       {...props}
     >
-      <div className="absolute inset-0 bg-[radial-gradient(#C17A52_1px,transparent_1px)] [background-size:16px_16px] opacity-10 pointer-events-none" />
+      <div className="absolute inset-0 bg-[radial-gradient(#C86D51_1px,transparent_1px)] [background-size:16px_16px] opacity-10 pointer-events-none" />
       <span className="relative z-10 max-w-[85%] font-medium">
         [Photo needed: {caption}]
       </span>

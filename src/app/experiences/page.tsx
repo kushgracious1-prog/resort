@@ -65,7 +65,7 @@ export default function ExperiencesPage() {
                 className="bg-limewash border border-sand-grey flex flex-col justify-between group p-6 space-y-4"
               >
                 <div className="space-y-4">
-                  <ImagePlaceholder caption={item.imageCaption} aspectRatio="16/9" />
+                  <ImagePlaceholder src={item.imageUrl} caption={item.imageCaption} aspectRatio="16/9" />
                   <span className="text-[11px] font-sans uppercase tracking-wider text-terracotta block">
                     {item.category}
                   </span>
@@ -123,7 +123,7 @@ export default function ExperiencesPage() {
               <p className="text-xs text-deep-olive/70 font-sans">{activeItem.subtitle}</p>
             </div>
 
-            <ImagePlaceholder caption={activeItem.imageCaption} aspectRatio="16/9" />
+            <ImagePlaceholder src={activeItem.imageUrl} caption={activeItem.imageCaption} aspectRatio="16/9" />
 
             <div className="space-y-3 font-sans text-xs sm:text-sm text-deep-olive/80 leading-relaxed">
               <p>{activeItem.description}</p>

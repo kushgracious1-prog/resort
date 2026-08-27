@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { ImagePlaceholder } from "@/components/ui/ImagePlaceholder";
-import { ROOMS, Room } from "@/data/rooms";
+import { ROOMS } from "@/data/rooms";
 import { Users, Maximize, Bed, Check, ArrowRight } from "lucide-react";
 
 interface PageProps {
@@ -76,16 +76,18 @@ export default async function RoomDetailPage({ params }: PageProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
             <div className="lg:col-span-8">
               <ImagePlaceholder
+                src={room.heroImageUrl}
                 caption={room.heroImageCaption}
                 aspectRatio="16/9"
                 className="w-full h-full min-h-[350px]"
               />
             </div>
             <div className="lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
-              {room.galleryCaptions.slice(0, 2).map((caption, idx) => (
+              {room.galleryImages.slice(0, 2).map((imgUrl, idx) => (
                 <ImagePlaceholder
                   key={idx}
-                  caption={caption}
+                  src={imgUrl}
+                  caption={room.galleryCaptions[idx] || room.name}
                   aspectRatio="16/9"
                 />
               ))}
@@ -201,7 +203,7 @@ export default async function RoomDetailPage({ params }: PageProps) {
               {relatedRooms.map((r) => (
                 <div key={r.id} className="border border-sand-grey bg-limewash p-6 flex flex-col justify-between">
                   <div className="space-y-3">
-                    <ImagePlaceholder caption={r.heroImageCaption} aspectRatio="16/9" />
+                    <ImagePlaceholder src={r.heroImageUrl} caption={r.heroImageCaption} aspectRatio="16/9" />
                     <span className="text-[11px] uppercase tracking-wider text-terracotta font-sans">
                       {r.viewType} • {r.sizeSqMeters} m²
                     </span>

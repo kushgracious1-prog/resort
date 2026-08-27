@@ -94,6 +94,7 @@ export default function OffersPage() {
 
               <div className="lg:col-span-6">
                 <ImagePlaceholder
+                  src={offer.imageUrl}
                   caption={offer.imageCaption}
                   aspectRatio="4/3"
                 />

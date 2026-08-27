@@ -85,15 +85,11 @@ export default function GalleryPage() {
                 className="cursor-pointer group relative overflow-hidden border border-sand-grey"
               >
                 <ImagePlaceholder
+                  src={item.imageUrl}
                   caption={item.caption}
                   aspectRatio={item.aspectRatio}
                   className="transition-transform duration-300 group-hover:scale-[1.02]"
                 />
-                <div className="absolute inset-0 bg-deep-olive/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                  <span className="text-xs text-limewash font-sans uppercase tracking-wider bg-deep-olive/80 px-3 py-1">
-                    Click to view details
-                  </span>
-                </div>
               </div>
             ))}
           </div>
@@ -120,13 +116,13 @@ export default function GalleryPage() {
           </button>
 
           <div className="max-w-4xl w-full space-y-4 text-center">
-            <ImagePlaceholder
-              caption={activeItem.caption}
-              aspectRatio="16/9"
-              className="w-full max-h-[70vh] object-contain border-sand-grey/40"
+            <img
+              src={activeItem.imageUrl}
+              alt={activeItem.caption}
+              className="max-h-[75vh] mx-auto object-contain border border-sand-grey/40 shadow-2xl"
             />
             <p className="text-sm font-sans text-limewash/90 tracking-wide max-w-xl mx-auto">
-              [Photo needed: {activeItem.caption}]
+              {activeItem.caption}
             </p>
           </div>
 

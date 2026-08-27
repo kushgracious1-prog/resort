@@ -8,6 +8,7 @@ export interface Experience {
   groupSize: string;
   description: string;
   highlights: string[];
+  imageUrl: string;
   imageCaption: string;
 }
 
@@ -27,6 +28,7 @@ export const EXPERIENCES: Experience[] = [
       "Unobstructed open-sea sunset views",
       "Captain & skipper guided"
     ],
+    imageUrl: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
     imageCaption: "Traditional wooden kaiki anchored in a secluded Aegean cove at sunset"
   },
   {
@@ -44,6 +46,7 @@ export const EXPERIENCES: Experience[] = [
       "Virgin olive oil tasting paired with regional sea salts",
       "Take-home bottle of current season's press"
     ],
+    imageUrl: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1200&q=80",
     imageCaption: "Handmade ceramic bowls of cold-pressed extra virgin olive oil and warm bread in olive grove"
   },
   {
@@ -61,6 +64,7 @@ export const EXPERIENCES: Experience[] = [
       "Sommelier paired wine tasting with lunch",
       "Printed family recipe folder to take home"
     ],
+    imageUrl: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80",
     imageCaption: "Long wooden outdoor dining table set with rustic terracotta dishes and fresh garden herbs"
   },
   {
@@ -78,6 +82,7 @@ export const EXPERIENCES: Experience[] = [
       "Calming chamomile and mountain tea infusion",
       "Blanket-wrapped seaside stargazing"
     ],
+    imageUrl: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80",
     imageCaption: "Open-air wooden wellness pavilion illuminated by soft lanterns against night sea"
   },
   {
@@ -95,6 +100,7 @@ export const EXPERIENCES: Experience[] = [
       "Shaded picnic with artisan cheeses, dried figs, and fresh juice",
       "Panoramic hilltop photographic vantage points"
     ],
+    imageUrl: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
     imageCaption: "Winding stone footpath along Aegean cliffside with wild thyme blooms"
   }
 ];

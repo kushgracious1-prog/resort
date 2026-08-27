@@ -111,6 +111,7 @@ export default function DiningPage() {
 
               <div className="lg:col-span-6">
                 <ImagePlaceholder
+                  src={venue.heroImageUrl}
                   caption={venue.heroImageCaption}
                   aspectRatio="4/3"
                 />

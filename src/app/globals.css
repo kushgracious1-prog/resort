@@ -1,8 +1,10 @@
 /**
- * KYMA BAY RESORT & SPA DESIGN SYSTEM BRAND DECISIONS:
- * Base color: limewash white `#F3EEE3` (light) / deep olive ink `#23281E` (dark text & dark-mode base)
- * Accent color: sea terracotta `#C17A52` — used sparingly (links, active states, one CTA), never as a background flood
- * Supporting neutral: warm sand-grey `#DAD2C3` for dividers, borders, and quiet section backgrounds
+ * KYMA BAY RESORT & SPA DESIGN SYSTEM BRAND DECISIONS (COPPER AQUAMARINE OVERRIDE):
+ * Base color: pearl limewash `#F4F8F8` (light) / deep aquamarine ink `#0F2D2E` (dark text & dark-mode base)
+ * Accent colors:
+ *   - copper `#C86D51` / metallic copper `#B87333`
+ *   - sea aquamarine `#00A896` / light aquamarine `#7FFFD4`
+ * Supporting neutral: soft aquamarine sand `#D0E5E5`
  * Heading typeface: Newsreader (warm literary serif) — headings only
  * Body typeface: Karla (rounded geometric sans) — body copy, UI labels
  * Spacing scale: 4 / 8 / 16 / 24 / 40 / 64 / 96px
@@ -11,12 +13,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-limewash: #F3EEE3;
-  --color-deep-olive: #23281E;
-  --color-terracotta: #C17A52;
-  --color-terracotta-hover: #A8653F;
-  --color-sand-grey: #DAD2C3;
-  --color-sand-light: #EBE5D8;
+  --color-limewash: #F4F8F8;
+  --color-deep-olive: #0F2D2E;
+  --color-terracotta: #C86D51;
+  --color-terracotta-hover: #B25A40;
+  --color-copper: #B87333;
+  --color-aquamarine: #00A896;
+  --color-aquamarine-light: #7FFFD4;
+  --color-sand-grey: #D0E5E5;
+  --color-sand-light: #E6F2F2;
 
   --font-serif: var(--font-newsreader), Georgia, serif;
   --font-sans: var(--font-karla), system-ui, sans-serif;
@@ -31,8 +36,8 @@
 }
 
 :root {
-  --background: #F3EEE3;
-  --foreground: #23281E;
+  --background: #F4F8F8;
+  --foreground: #0F2D2E;
 }
 
 body {
